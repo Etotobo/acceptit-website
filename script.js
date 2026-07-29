@@ -1,5 +1,5 @@
 /**
- * ACCEPT IT SARL - Main Application Script
+ * ACCEPT IT - Main Application Script
  * Features: i18n Translation Matrix, Theme Switcher, Scroll Animations, Form Handler
  */
 
@@ -10,7 +10,7 @@ const translations = {
     hero: {
       badge: "🇨🇲 Agence Digital Leader au Cameroun",
       title: "Nous Façonnons l'Avenir Digital de Votre Entreprise",
-      subtitle: "Accept IT SARL conçoit des plateformes web sur-mesure, des applications mobiles performantes et des stratégies digitales à fort impact.",
+      subtitle: "Accept IT conçoit des plateformes web sur-mesure, des applications mobiles performantes et des stratégies digitales à fort impact.",
       btnContact: "Démarrer un Projet",
       btnWork: "Nos Réalisations"
     },
@@ -18,7 +18,7 @@ const translations = {
       title: "Qui sommes-nous ?",
       subtitle: "Votre partenaire technologique d'excellence en Afrique centrale",
       heading: "Allier innovation technique et vision stratégique",
-      p1: "Basée au Cameroun, Accept IT SARL est une agence informatique spécialisée dans le développement de solutions web et mobiles modernes. Nous accompagnons startups, PME et grandes institutions dans leur transformation numérique.",
+      p1: "Basée au Cameroun, Accept IT est une agence informatique spécialisée dans le développement de solutions web et mobiles modernes. Nous accompagnons startups, PME et grandes institutions dans leur transformation numérique.",
       p2: "Notre équipe d'ingénieurs et designers passionnés s'engage à livrer des produits robustes, sécurisés et évolutifs qui respectent les normes internationales du secteur."
     },
     stats: { projects: "Projets Livrés", satisfaction: "Satisfaction Clients", support: "Support Technique", experience: "Ans d'Expérience" },
@@ -57,7 +57,7 @@ const translations = {
     hero: {
       badge: "🇨🇲 Leading Digital Agency in Cameroon",
       title: "We Shape the Digital Future of Your Business",
-      subtitle: "Accept IT SARL builds custom web platforms, high-performance mobile apps, and high-impact digital strategies.",
+      subtitle: "Accept IT builds custom web platforms, high-performance mobile apps, and high-impact digital strategies.",
       btnContact: "Start a Project",
       btnWork: "Our Work"
     },
@@ -65,7 +65,7 @@ const translations = {
       title: "About Accept IT",
       subtitle: "Your premier technology partner in Central Africa",
       heading: "Combining technical innovation with strategic vision",
-      p1: "Based in Cameroon, Accept IT SARL is an IT agency specializing in modern web and mobile solution development. We help startups, SMEs, and corporate clients undergo digital transformation.",
+      p1: "Based in Cameroon, Accept IT is an IT agency specializing in modern web and mobile solution development. We help startups, SMEs, and corporate clients undergo digital transformation.",
       p2: "Our team of passionate engineers and designers is committed to delivering robust, secure, and scalable digital products aligned with global industry standards."
     },
     stats: { projects: "Projects Delivered", satisfaction: "Client Satisfaction", support: "Technical Support", experience: "Years Experience" },
