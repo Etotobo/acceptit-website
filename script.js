@@ -227,16 +227,30 @@ window.addEventListener('scroll', () => {
 contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
 
-  // Display success message
-  const msg = translations[currentLang].contact.successMsg;
-  formFeedback.textContent = msg;
-  formFeedback.className = 'form-feedback success';
+  const submitBtn = contactForm.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  submitBtn.textContent = '...';
 
-  // Reset form inputs
-  contactForm.reset();
-
-  // Hide message after 6 seconds
-  setTimeout(() => {
-    formFeedback.style.display = 'none';
-  }, 6000);
+  // EmailJS Service ID, Template ID
+  emailjs.send('service_wc6qqti', 'template_qr05obr', {
+    time: (new Date()).toString(),
+    from_name: document.getElementById('name').value,
+    from_email: document.getElementById('email').value,
+    service_requested: document.getElementById('service').value,
+    message: document.getElementById('message').value,
+    to_email: 'contact@acceptit.cm'
+  })
+  .then(() => {
+    formFeedback.textContent = translations[currentLang].contact.successMsg;
+    formFeedback.className = 'form-feedback success';
+    contactForm.reset();
+  })
+  .catch((error) => {
+    formFeedback.textContent = "An error occurred. Please send an email directly to contact@acceptit.cm";
+    formFeedback.className = 'form-feedback error';
+  })
+  .finally(() => {
+    submitBtn.disabled = false;
+    submitBtn.textContent = translations[currentLang].contact.sendBtn;
+  });
 });
