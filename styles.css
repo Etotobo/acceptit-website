@@ -231,7 +231,7 @@ h1, h2, h3 {
 
 .hero-container {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   gap: 50px;
   align-items: center;
 }
@@ -584,7 +584,7 @@ h1, h2, h3 {
   .hero-container,
   .about-grid,
   .contact-wrapper {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero-content h1 {
