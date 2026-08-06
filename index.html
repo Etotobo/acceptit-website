@@ -7,21 +7,32 @@
   <meta name="description" content="Accept IT - Agence web et digitale à Douala/Yaoundé, Cameroun. Création de sites web, applications mobiles, design UI/UX et conseil IT." />
   
   <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+
+  <!-- Theme Init (runs before CSS paints to prevent a flash of the wrong theme) -->
+  <script>
+    (function() {
+      var theme = localStorage.getItem('acceptit_theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
   <!-- Font Awesome for Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" />
+
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="styles.css" />
 
   <!-- EmailJS -->
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3.12.1/dist/email.min.js"
+    integrity="sha384-VDbnsk/qjpIVHPQMkJiROI+vW/7cw0k8TFYVLUabm7EWoLEDwcXh09XQ6gQ86Y0B" crossorigin="anonymous"></script>
   <script>
     (function() {
       // Replace with your EmailJS Public Key from emailjs.com
       emailjs.init("uCI7fD7V8dzuDz-51");
     })();
   </script>
-   
+
 </head>
 <body>
 
@@ -43,17 +54,17 @@
       <div class="header-controls">
         <!-- Language Switcher -->
         <button id="lang-toggle" class="btn-control" aria-label="Toggle Language">
-          <i class="fa-solid me-1"></i> <span id="lang-label">EN</span>
+          <i class="fa-solid fa-globe" aria-hidden="true"></i> <span id="lang-label">EN</span>
         </button>
 
         <!-- Theme Switcher -->
         <button id="theme-toggle" class="btn-control" aria-label="Toggle Theme">
-          <i class="fa-solid fa-sun" id="theme-icon"></i>
+          <i class="fa-solid fa-sun" id="theme-icon" aria-hidden="true"></i>
         </button>
 
         <!-- Mobile Menu Toggle -->
         <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
-          <i class="fa-solid fa-bars"></i>
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
         </button>
       </div>
     </div>
@@ -98,7 +109,7 @@
   <section id="about" class="section about-section">
     <div class="container">
       <div class="section-title animate-on-scroll">
-        <h2 data-i18n="about.title">À Propos d'Accept IT</h2>
+        <h2 data-i18n="about.title">Qui sommes-nous ?</h2>
         <p data-i18n="about.subtitle">Votre partenaire technologique d'excellence en Afrique centrale</p>
       </div>
 
@@ -145,27 +156,27 @@
 
       <div class="services-grid">
         <div class="service-card animate-on-scroll">
-          <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="service-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
           <h3 data-i18n="services.s1Title">Développement Web</h3>
-          <p data-i18n="services.s1Desc">Sites vitrines, plateformes e-commerce et applications web sur-mesure rapides et référencées sur Google.</p>
+          <p data-i18n="services.s1Desc">Sites vitrines, plateformes e-commerce et applications web sur-mesure rapides et référencées.</p>
         </div>
 
         <div class="service-card animate-on-scroll">
-          <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <div class="service-icon"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></div>
           <h3 data-i18n="services.s2Title">Applications Mobiles</h3>
-          <p data-i18n="services.s2Desc">Conception d'applications iOS et Android fluides et intuitives (React Native, Flutter, Native).</p>
+          <p data-i18n="services.s2Desc">Conception d'applications iOS et Android fluides et intuitives (React Native, Flutter).</p>
         </div>
 
         <div class="service-card animate-on-scroll">
-          <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+          <div class="service-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
           <h3 data-i18n="services.s3Title">Design UI/UX</h3>
-          <p data-i18n="services.s3Desc">Interfaces modernes, ergonomiques et centrées sur l'expérience utilisateur pour captiver vos visiteurs.</p>
+          <p data-i18n="services.s3Desc">Interfaces modernes, ergonomiques et centrées sur l'expérience utilisateur.</p>
         </div>
 
         <div class="service-card animate-on-scroll">
-          <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+          <div class="service-icon"><i class="fa-solid fa-cloud" aria-hidden="true"></i></div>
           <h3 data-i18n="services.s4Title">Cloud & DevOps</h3>
-          <p data-i18n="services.s4Desc">Hébergement haute disponibilité, sécurisation des données et infrastructure Cloud optimisée.</p>
+          <p data-i18n="services.s4Desc">Hébergement haute disponibilité, sécurisation des données et infrastructure Cloud.</p>
         </div>
       </div>
     </div>
@@ -182,7 +193,7 @@
       <div class="portfolio-grid">
         <div class="project-card animate-on-scroll">
           <div class="project-image">
-            <i class="fa-solid fa-cart-shopping project-placeholder-icon"></i>
+            <i class="fa-solid fa-cart-shopping project-placeholder-icon" aria-hidden="true"></i>
           </div>
           <div class="project-content">
             <span class="project-tag">E-Commerce</span>
@@ -193,7 +204,7 @@
 
         <div class="project-card animate-on-scroll">
           <div class="project-image">
-            <i class="fa-solid fa-hospital project-placeholder-icon"></i>
+            <i class="fa-solid fa-hospital project-placeholder-icon" aria-hidden="true"></i>
           </div>
           <div class="project-content">
             <span class="project-tag">SaaS / Web App</span>
@@ -204,7 +215,7 @@
 
         <div class="project-card animate-on-scroll">
           <div class="project-image">
-            <i class="fa-solid fa-building-columns project-placeholder-icon"></i>
+            <i class="fa-solid fa-building-columns project-placeholder-icon" aria-hidden="true"></i>
           </div>
           <div class="project-content">
             <span class="project-tag">Corporate</span>
@@ -230,7 +241,7 @@
           <p data-i18n="contact.infoDesc">Vous avez un projet en tête ou souhaitez moderniser votre système actuel ? Notre équipe est là pour vous aider.</p>
           
           <div class="info-item">
-            <i class="fa-solid fa-location-dot"></i>
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
             <div>
               <strong>Adresse</strong>
               <p>Total Borne 10, Odza, Yaoundé, Cameroun</p>
@@ -238,7 +249,7 @@
           </div>
 
           <div class="info-item">
-            <i class="fa-solid fa-envelope"></i>
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
             <div>
               <strong>Email</strong>
               <p>contact@acceptit.cm</p>
@@ -246,7 +257,7 @@
           </div>
 
           <div class="info-item">
-            <i class="fa-solid fa-phone"></i>
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
             <div>
               <strong>Téléphone</strong>
               <p>+237 671 35 70 75</p>

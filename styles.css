@@ -533,6 +533,13 @@ h1, h2, h3 {
   border: 1px solid #27C93F;
 }
 
+.form-feedback.error {
+  display: block;
+  background-color: rgba(229, 9, 20, 0.15);
+  color: var(--primary-red);
+  border: 1px solid var(--primary-red);
+}
+
 /* ================= Footer ================= */
 .footer {
   background: #050505;
