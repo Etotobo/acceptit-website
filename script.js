@@ -189,6 +189,16 @@ document.querySelectorAll('.nav-link').forEach(link => {
   });
 });
 
+// Close mobile menu on clicking outside of it
+document.addEventListener('click', (event) => {
+  const isClickInsideMenu = navMenu.contains(event.target);
+  const isClickOnToggle = mobileToggleBtn.contains(event.target);
+
+  if (navMenu.classList.contains('active') && !isClickInsideMenu && !isClickOnToggle) {
+    navMenu.classList.remove('active');
+  }
+});
+
 // ================= SCROLL ANIMATIONS =================
 function initScrollAnimations() {
   const observer = new IntersectionObserver((entries) => {
